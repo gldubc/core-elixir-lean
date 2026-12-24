@@ -1,0 +1,5 @@
+name = "CoreElixir"
+defaultTargets = ["CoreElixir"]
+
+[[lean_lib]]
+name = "CoreElixir"
