@@ -31,3 +31,7 @@ I am unsure who would benefit from this. It does serve as a certificate of the e
 ## Paper
 
 Giuseppe Castagna and Guillaume Duboc. *Guard Analysis and Safe Erasure Gradual Typing: a Type System for Elixir*. Logical Methods in Computer Science, volume 22, issue 4, paper 31, 2026. [arXiv:2408.14345](https://arxiv.org/abs/2408.14345)
+
+## License
+
+[Apache 2.0](LICENSE)
